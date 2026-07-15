@@ -98,31 +98,34 @@ function ArmadilloIllustration({ text }) {
       <title id="armadilloTitle">{text.illustrationTitle}</title>
       <desc id="armadilloDesc">{text.illustrationDesc}</desc>
       <defs>
-        <linearGradient id="shellGradient" x1="122" y1="103" x2="394" y2="277" gradientUnits="userSpaceOnUse">
+        <linearGradient id="shellGradient" x1="90" x2="410" y1="70" y2="300" gradientUnits="userSpaceOnUse">
           <stop stopColor="#d9a441" />
           <stop offset="1" stopColor="#b86b48" />
         </linearGradient>
         <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
-          <feDropShadow dx="0" dy="18" stdDeviation="18" floodColor="#4a2d1e" floodOpacity=".14" />
+          <feDropShadow dx="0" dy="18" stdDeviation="18" floodColor="#4a2d1e" floodOpacity=".16" />
         </filter>
       </defs>
-      <path className="halo" d="M84 288c-43-61-28-146 39-192 76-52 196-49 270 3 62 44 76 125 33 184-51 70-161 77-237 60-44-10-80-28-105-55Z" />
+      <path className="halo" d="M101 304C49 244 61 154 126 98c70-61 183-72 260-23 68 43 91 135 47 201-49 72-151 82-221 73-45-6-82-20-111-45Z" />
       <g filter="url(#softShadow)">
-        <path className="visualBase" d="M82 252c21-84 91-139 181-144 90-5 160 36 184 101 15 42-9 78-63 96-52 18-133 19-198 1-55-15-91-34-104-54Z" />
-        <path className="shellPanel panelOne" d="M126 240c15-55 56-93 112-107 6 55-1 111-21 166-43-8-76-28-91-59Z" />
-        <path className="shellPanel panelTwo" d="M226 130c35-9 73-6 107 8-22 48-30 101-23 158-32 10-66 11-98 4 8-57 12-113 14-170Z" />
-        <path className="shellPanel panelThree" d="M337 140c43 21 75 58 84 99-16 24-43 42-78 52-15-51-16-101-6-151Z" />
-        <path className="profileLine" d="M81 252c26-94 107-153 207-147 89 5 151 55 162 121 6 38-19 70-70 87-61 20-157 15-224-12-38-15-63-32-75-49Z" />
-        <path className="headMark" d="M403 220c35 4 58 20 62 45-22 17-56 22-87 12 9-20 17-38 25-57Z" />
-        <path className="tailMark" d="M97 248c-28 0-49 11-65 33 29 1 53-6 73-22" />
-        <path className="segmentLine" d="M177 151c-19 38-25 82-17 132M253 120c-16 55-18 114-6 177M332 138c-13 48-11 97 7 147" />
-        <path className="dataCard" d="M112 81h108a18 18 0 0 1 18 18v56a18 18 0 0 1-18 18H112a18 18 0 0 1-18-18V99a18 18 0 0 1 18-18Z" />
-        <path className="dataCheck" d="m121 127 20 20 42-50" />
-        <path className="dataLine" d="M193 113h30M193 140h22" />
+        <path className="body" d="M72 248c14-92 89-157 190-163 100-5 176 47 185 119 8 71-53 116-155 126-97 10-190-19-220-82Z" />
+        <path className="shell" d="M105 233c14-72 75-122 157-126 80-4 142 36 150 93 7 57-43 94-125 103-78 8-153-15-182-70Z" />
+        <path className="face" d="M383 197c38 1 67 20 68 48 1 23-20 41-52 44-30 3-54-11-60-35-6-25 11-58 44-57Z" />
+        <circle cx="415" cy="237" r="5" fill="#2b211a" />
+        <path d="M435 255c-10 9-21 10-34 3" fill="none" stroke="#2b211a" strokeWidth="6" strokeLinecap="round" />
+        <path className="tail" d="M98 247c-35-7-56 6-68 32 35 3 62-6 82-25" />
+        <path className="leg" d="M173 309c-5 21 8 35 31 34" />
+        <path className="leg" d="M311 304c-4 21 9 34 32 33" />
+        <path className="band" d="M165 131c-26 41-31 99-15 158" />
+        <path className="band" d="M222 110c-27 48-31 118-12 188" />
+        <path className="band" d="M281 110c-24 51-23 121 4 186" />
+        <path className="band" d="M336 131c-16 45-9 103 20 151" />
+        <path className="checkCard" d="M118 91h96a20 20 0 0 1 20 20v50a20 20 0 0 1-20 20h-96a20 20 0 0 1-20-20v-50a20 20 0 0 1 20-20Z" />
+        <path className="check" d="m126 136 18 18 38-45" />
+        <path className="line" d="M190 122h28M190 148h20" />
       </g>
-      <circle className="riskSignal signalOne" cx="430" cy="115" r="10" />
-      <circle className="riskSignal signalTwo" cx="76" cy="157" r="7" />
-      <circle className="riskSignal signalThree" cx="450" cy="305" r="5" />
+      <circle className="accentDot dotOne" cx="432" cy="111" r="10" />
+      <circle className="accentDot dotTwo" cx="81" cy="152" r="7" />
     </svg>
   );
 }

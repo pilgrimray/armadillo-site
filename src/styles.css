@@ -193,57 +193,44 @@ h1 {
   fill: #3b2a20;
 }
 
-.visualBase {
-  fill: #3b2a20;
-}
-
-.shellPanel {
+.shell {
   fill: url("#shellGradient");
 }
 
-.panelTwo {
-  opacity: .95;
-}
-
-.panelThree {
-  opacity: .88;
-}
-
-.profileLine {
-  fill: none;
-  stroke: #3b2a20;
-  stroke-width: 12;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.headMark {
+.face {
   fill: #c98159;
 }
 
-.tailMark {
+.tail {
   fill: none;
   stroke: #3b2a20;
-  stroke-width: 14;
+  stroke-width: 18;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
-.segmentLine {
+.leg {
+  fill: none;
+  stroke: #3b2a20;
+  stroke-width: 18;
+  stroke-linecap: round;
+}
+
+.band {
   fill: none;
   stroke: #f8efe3;
-  stroke-width: 11;
+  stroke-width: 13;
   stroke-linecap: round;
   opacity: .7;
 }
 
-.dataCard {
+.checkCard {
   fill: #fffaf0;
   stroke: rgba(44, 33, 25, .14);
   stroke-width: 2;
 }
 
-.dataCheck {
+.check {
   fill: none;
   stroke: #8f4d36;
   stroke-width: 12;
@@ -251,23 +238,19 @@ h1 {
   stroke-linejoin: round;
 }
 
-.dataLine {
+.line {
   fill: none;
   stroke: #d8a33d;
   stroke-width: 7;
   stroke-linecap: round;
 }
 
-.riskSignal {
+.accentDot {
   fill: #d8a33d;
 }
 
-.signalTwo {
+.dotTwo {
   fill: #b86b48;
-}
-
-.signalThree {
-  fill: #8f4d36;
 }
 
 .features {
@@ -379,7 +362,7 @@ h1 {
     animation: settle 700ms ease-out both;
   }
 
-  .riskSignal {
+  .accentDot {
     animation: drift 4s ease-in-out infinite;
   }
 }
