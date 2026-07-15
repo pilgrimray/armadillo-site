@@ -42,6 +42,42 @@ a {
   display: grid;
   grid-template-rows: 1fr auto auto;
   gap: 30px;
+  position: relative;
+}
+
+.language-switcher {
+  justify-self: end;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid rgba(44, 33, 25, .16);
+  border-radius: 999px;
+  background: rgba(255, 252, 246, .72);
+  box-shadow: 0 12px 30px rgba(74, 45, 30, .08);
+}
+
+.language-switcher button {
+  min-width: 44px;
+  min-height: 34px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #6d3b28;
+  cursor: pointer;
+  font: inherit;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+.language-switcher button.active {
+  background: #2c2119;
+  color: #fff8ed;
+}
+
+.language-switcher button:not(.active):hover {
+  background: rgba(216, 163, 61, .18);
 }
 
 .hero {
@@ -84,6 +120,18 @@ h1 {
   color: #564235;
   font-size: clamp(1.04rem, 2.7vw, 1.28rem);
   line-height: 1.6;
+}
+
+.use-case {
+  max-width: 640px;
+  margin: 16px 0 0;
+  padding: 16px 18px;
+  border-left: 4px solid #d8a33d;
+  border-radius: 0 18px 18px 0;
+  background: rgba(255, 250, 240, .58);
+  color: #684e3d;
+  font-size: clamp(1rem, 2.2vw, 1.12rem);
+  line-height: 1.58;
 }
 
 .actions {
@@ -145,44 +193,57 @@ h1 {
   fill: #3b2a20;
 }
 
-.shell {
+.visualBase {
+  fill: #3b2a20;
+}
+
+.shellPanel {
   fill: url("#shellGradient");
 }
 
-.face {
-  fill: #c98159;
+.panelTwo {
+  opacity: .95;
 }
 
-.tail {
+.panelThree {
+  opacity: .88;
+}
+
+.profileLine {
   fill: none;
   stroke: #3b2a20;
-  stroke-width: 18;
+  stroke-width: 12;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
-.leg {
-  fill: none;
-  stroke: #3b2a20;
-  stroke-width: 18;
-  stroke-linecap: round;
+.headMark {
+  fill: #c98159;
 }
 
-.band {
+.tailMark {
+  fill: none;
+  stroke: #3b2a20;
+  stroke-width: 14;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.segmentLine {
   fill: none;
   stroke: #f8efe3;
-  stroke-width: 13;
+  stroke-width: 11;
   stroke-linecap: round;
   opacity: .7;
 }
 
-.checkCard {
+.dataCard {
   fill: #fffaf0;
   stroke: rgba(44, 33, 25, .14);
   stroke-width: 2;
 }
 
-.check {
+.dataCheck {
   fill: none;
   stroke: #8f4d36;
   stroke-width: 12;
@@ -190,19 +251,23 @@ h1 {
   stroke-linejoin: round;
 }
 
-.line {
+.dataLine {
   fill: none;
   stroke: #d8a33d;
   stroke-width: 7;
   stroke-linecap: round;
 }
 
-.accentDot {
+.riskSignal {
   fill: #d8a33d;
 }
 
-.dotTwo {
+.signalTwo {
   fill: #b86b48;
+}
+
+.signalThree {
+  fill: #8f4d36;
 }
 
 .features {
@@ -314,7 +379,7 @@ h1 {
     animation: settle 700ms ease-out both;
   }
 
-  .accentDot {
+  .riskSignal {
     animation: drift 4s ease-in-out infinite;
   }
 }
